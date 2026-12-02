@@ -24,10 +24,9 @@ export const experiences: Experience[] = [
         summary:
             "Modernized legacy business systems with modern Laravel architecture, improving data accuracy and operational workflows.",
         achievements: [
-            "Migrated legacy system to modern Laravel application with zero data loss",
-            "Implemented branch-level reporting with dynamic user/branch/warehouse filtering",
-            "Designed grouped AR/AP features reducing debt tracking complexity",
-            "Enhanced COGS calculations with labor and shipping cost components",
+            "Replaced a legacy system with a Laravel application and migrated 9,800+ records (10 users, 2 warehouses).",
+            "Built grouped AR/AP tracking for customers and suppliers and automated reports with user and warehouse filtering.",
+            "Improved pricing accuracy by including labor and shipping costs in goods-receipt COGS.",
         ],
     },
     {
@@ -51,10 +50,10 @@ export const experiences: Experience[] = [
         summary:
             "Led end-to-end backend development across diverse projects, enabling team to scale operations and increase client capacity.",
         achievements: [
-            "Delivered production APIs and full-stack solutions for enterprise clients",
-            "Optimized performance and fixed critical issues under tight deadlines",
-            "Eliminated need for additional hire through solo backend management",
-            "Assisting in client meetings when the project manager was unavailable.",
+            "Delivered 22 projects in teams of 4-5, from company profile websites to API-driven applications (Laravel, NestJS).",
+            "Owned the backend on 10 projects, from API design and databases to Ubuntu (LAMP) deployment on DigitalOcean.",
+            "Integrated 9 third-party APIs, incl. Google, Xendit, MokaPOS, and Sepulsa, for payments, POS, and IMEI validation.",
+            "Contributed to a live React application and represented the team in client meetings when the PM was unavailable.",
         ],
     },
     {
@@ -73,10 +72,8 @@ export const experiences: Experience[] = [
         summary:
             "Built complete business system replacement improving reliability, accuracy, and profitability for manufacturing operations.",
         achievements: [
-            "Rebuilt entire system from legacy codebase to modern Laravel architecture",
-            "Eliminated monthly stock discrepancies with real-time tracking",
-            "Implemented approval workflows preventing unauthorized transaction modifications",
-            "Delivered FIFO-based financial reports improving pricing accuracy and revenue",
+            "Rebuilt the client's internal system in Laravel and migrated 15,000+ records for 13 users across 5 warehouses.",
+            "Added stock cards, approval workflow, and FIFO reports to fix stock discrepancies and improve COGS accuracy.",
         ],
     },
 ];

@@ -45,23 +45,23 @@ const Hero = (props: HeroProps) => {
                                 </h1>
                                 <p className="hero-description">
                                     Backend engineer with 5+ years of
-                                    experience. I specialize in Laravel and
-                                    MySQL, building REST APIs, dashboards,
-                                    booking systems, and payment integrations
-                                    for clients worldwide.
+                                    experience. Delivered 22 projects, including
+                                    building REST APIs, third-party API
+                                    integrations, legacy system migrations, and
+                                    Ubuntu/DigitalOcean deployment
                                 </p>
                             </div>
                             <div className="hero-cta">
                                 <Button
                                     type="link"
-                                    href="https://drive.google.com/file/d/19iHzERNzrWTVzXND2omJxFZwbZP2UHQ9/view?usp=sharing"
+                                    href="https://drive.google.com/file/d/1nvEinzo0VszSQcaHfK1Jocs-keMdxSOW/view?usp=sharing"
                                     target="_blank"
                                     className="btn btn-primary"
-                                    aria-label="Download CV"
+                                    aria-label="Download Resume"
                                     isExternal
                                 >
                                     <span className="btn-icon">→</span>
-                                    Download CV
+                                    Download Resume
                                 </Button>
                                 <Button
                                     type="button"
